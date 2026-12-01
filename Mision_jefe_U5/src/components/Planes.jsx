@@ -19,7 +19,7 @@ function Planes() {
 
         <ul className="mt-14 grid gap-10 md:grid-cols-3 md:gap-7">
           {planes.map((plan) => (
-            <li key={plan.nombre}>
+            <li key={plan.nombre} className="motion-safe:al-bajar">
               <article
                 className={cn(
                   "relative flex h-full flex-col gap-4 border-3 border-tinta p-6 shadow-dura-m dark:border-humo dark:shadow-ascua",

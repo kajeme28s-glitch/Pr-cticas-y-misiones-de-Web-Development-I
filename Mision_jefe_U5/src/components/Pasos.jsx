@@ -19,7 +19,7 @@ function Pasos() {
           {pasos.map((paso, i) => (
             <li
               key={paso.titulo}
-              className="flex flex-col gap-2 border-3 border-tinta bg-hueso p-6 text-tinta shadow-dura-m dark:border-humo dark:bg-ceniza dark:text-humo dark:shadow-ascua"
+              className="flex flex-col gap-2 border-3 border-tinta bg-hueso p-6 text-tinta shadow-dura-m motion-safe:al-bajar dark:border-humo dark:bg-ceniza dark:text-humo dark:shadow-ascua"
             >
               <span
                 aria-hidden="true"

@@ -21,7 +21,7 @@ function Cortes() {
 
       <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {cortes.map((corte) => (
-          <li key={corte.nombre}>
+          <li key={corte.nombre} className="motion-safe:al-bajar">
             <TarjetaCorte corte={corte} />
           </li>
         ))}

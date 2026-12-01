@@ -18,7 +18,7 @@ function MapaVaca() {
       </p>
 
       <div className="mt-8 grid items-center gap-8 lg:grid-cols-2">
-        <div className="border-3 border-tinta bg-hueso p-4 shadow-dura-m sm:p-6 dark:border-humo dark:bg-ceniza dark:shadow-ascua">
+        <div className="border-3 border-tinta bg-hueso p-4 shadow-dura-m motion-safe:al-bajar sm:p-6 dark:border-humo dark:bg-ceniza dark:shadow-ascua">
           <svg
             viewBox="0 0 520 290"
             role="img"

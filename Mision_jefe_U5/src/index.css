@@ -124,6 +124,49 @@
   background-size: 56px 56px;
 }
 
+/* Animaciones ligadas al scroll (CSS scroll-driven animations): sin JavaScript.
+   Si el navegador no las soporta (@supports), el contenido se ve normal, sin animar. */
+@keyframes al-mostrador {
+  from {
+    opacity: 0;
+    transform: translateY(3rem) rotate(-2deg) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes coccion {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* Cada tarjeta «se coloca en el mostrador» mientras entra en pantalla.
+   La animación avanza con el scroll (view()), no con el tiempo: si subes, se deshace. */
+@utility al-bajar {
+  @supports (animation-timeline: view()) {
+    animation: al-mostrador linear both;
+    animation-timeline: view();
+    animation-range: entry 10% cover 30%;
+  }
+}
+
+/* Barra de cocción: se llena de crudo a hecho según lo que llevas leído de la página */
+@utility barra-coccion {
+  display: none;
+  @supports (animation-timeline: scroll()) {
+    display: block;
+    transform-origin: left;
+    animation: coccion linear both;
+    animation-timeline: scroll(root);
+  }
+}
+
 @layer base {
   html {
     color-scheme: light;

@@ -34,7 +34,7 @@ function Maduracion() {
             <li
               key={escalon.dias}
               className={cn(
-                "flex min-h-36 flex-col justify-between gap-3 p-5",
+                "flex min-h-36 flex-col justify-between gap-3 p-5 motion-safe:al-bajar",
                 escalon.clases,
               )}
             >
