@@ -1,2 +1,93 @@
-/* Tailwind v4: una sola línea sustituye a @tailwind base/components/utilities */
 @import "tailwindcss";
+
+/* El modo oscuro («modo brasa») se activa con la clase .dark en <html>,
+   no solo con la preferencia del sistema. Así funciona el botón de tema. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Quitamos la paleta de serie: solo existen nuestros colores.
+     Si alguien escribe bg-blue-500, no genera nada. */
+  --color-*: initial;
+
+  /* Tema claro: mostrador de carnicería */
+  --color-azulejo: #fbeff0; /* fondo de página */
+  --color-junta: #f2dcdf; /* juntas del azulejo (decoración) */
+  --color-hueso: #fffdf8; /* tarjetas, cabecera, pie */
+  --color-tinta: #1d1a19; /* texto y bordes */
+  --color-tinta-suave: #5a4f4c; /* texto secundario (7:1) */
+
+  /* Modo brasa: carbón y ascuas */
+  --color-carbon: #1a1413; /* fondo de página */
+  --color-junta-brasa: #251c1a;
+  --color-ceniza: #241b19; /* tarjetas, cabecera, pie */
+  --color-humo: #f6e9e4; /* texto y bordes */
+  --color-humo-suave: #cdbbb5; /* texto secundario (9,8:1) */
+  --color-ascua: #ff8a4c; /* color de las sombras duras */
+
+  /* Rampas de marca (50 claro → 950 oscuro, como las de Tailwind) */
+  --color-sangre-50: #f7d9dd;
+  --color-sangre-200: #e9a3ad;
+  --color-sangre-400: #f2707f; /* marca en modo brasa */
+  --color-sangre-500: #b8394c;
+  --color-sangre-700: #9b1c2e; /* marca en tema claro */
+  --color-sangre-800: #6e1222;
+  --color-sangre-900: #5a2a30;
+  --color-sangre-950: #3a2723;
+
+  --color-mostaza-100: #fbe7b8;
+  --color-mostaza-400: #f2b330; /* etiquetas; siempre con texto tinta */
+  --color-mostaza-900: #3d3320;
+
+  --color-perejil-50: #dcebe2;
+  --color-perejil-700: #1e5b43;
+  --color-perejil-800: #2e3a2f;
+  --color-perejil-900: #1f3d31;
+
+  /* Tipografía (cargada con @fontsource en main.jsx) */
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --leading-apretado: 0.9; /* titulares enormes */
+
+  /* Espaciado con nombre */
+  --spacing-gutter: 1.25rem; /* margen lateral de la página */
+  --spacing-seccion: 5.5rem; /* padding vertical de sección en escritorio */
+
+  /* Sombras duras, sin desenfoque. El color se cambia con shadow-ascua en modo brasa. */
+  --shadow-dura-s: 3px 3px 0 var(--color-tinta);
+  --shadow-dura-m: 6px 6px 0 var(--color-tinta);
+  --shadow-dura-l: 10px 10px 0 var(--color-tinta);
+}
+
+/* Fondo de azulejo: dos degradados de 2px forman la rejilla de juntas */
+@utility fondo-azulejo {
+  background-image:
+    linear-gradient(var(--color-junta) 2px, transparent 2px),
+    linear-gradient(90deg, var(--color-junta) 2px, transparent 2px);
+  background-size: 56px 56px;
+}
+
+@utility fondo-azulejo-brasa {
+  background-image:
+    linear-gradient(var(--color-junta-brasa) 2px, transparent 2px),
+    linear-gradient(90deg, var(--color-junta-brasa) 2px, transparent 2px);
+  background-size: 56px 56px;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark; /* barras de scroll y controles nativos en oscuro */
+  }
+
+  /* Anillo de foco para teclado en todo lo interactivo.
+     Mostaza no vale en claro (1,7:1), por eso cambia según el tema. */
+  :focus-visible {
+    outline: 3px solid var(--color-sangre-700);
+    outline-offset: 3px;
+  }
+  .dark :focus-visible {
+    outline-color: var(--color-mostaza-400);
+  }
+}

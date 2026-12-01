@@ -8,8 +8,18 @@
       content="Trick or Meat: chuletones madurados por suscripción, envasados al vacío y listos para la parrilla."
     />
     <title>Trick or Meat · Chuletones por suscripción</title>
+    <script>
+      // Antes de pintar: tema guardado o, si no hay, el del sistema (evita el parpadeo)
+      const guardado = localStorage.getItem("tema");
+      const sistemaOscuro = matchMedia("(prefers-color-scheme: dark)").matches;
+      if (guardado === "brasa" || (!guardado && sistemaOscuro)) {
+        document.documentElement.classList.add("dark");
+      }
+    </script>
   </head>
-  <body>
+  <body
+    class="bg-azulejo fondo-azulejo font-body text-tinta antialiased dark:bg-carbon dark:fondo-azulejo-brasa dark:text-humo"
+  >
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
