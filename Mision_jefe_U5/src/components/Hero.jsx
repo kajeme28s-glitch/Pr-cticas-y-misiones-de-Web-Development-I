@@ -33,7 +33,7 @@ function Hero() {
           </Boton>
         </div>
         <p className="mt-6 text-base text-tinta-suave dark:text-humo-suave">
-          Envío refrigerado en 24 h a la península. Cancelas cuando quieras, sin
+          Envío refrigerado en 24 h a la península. Cancelas cuando quieras, sin
           llamar a nadie.
         </p>
       </div>
@@ -50,7 +50,7 @@ function Hero() {
 
         <Sello className="absolute -top-8 -left-3" />
 
-        <div className="absolute -top-5 -right-3 rotate-6 border-3 border-tinta bg-hueso px-4 py-2 text-center font-display shadow-dura-s dark:border-humo dark:bg-ceniza dark:shadow-ascua">
+        <div className="absolute -top-5 -right-3 rotate-6 border-3 border-tinta bg-hueso px-4 py-2 text-center font-display shadow-dura-s motion-safe:animate-temblar dark:border-humo dark:bg-ceniza dark:shadow-ascua">
           <span className="block text-sm">Su turno</span>
           <span className="block text-4xl leading-none font-extrabold text-sangre-700 dark:text-sangre-400">
             46

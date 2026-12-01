@@ -39,7 +39,7 @@ function Planes() {
                 </h3>
                 <p>{plan.cantidad}</p>
                 <p className="font-display text-6xl leading-none font-extrabold tracking-tight">
-                  {plan.precio} €
+                  {plan.precio}&nbsp;€
                   <span className="text-xl font-semibold tracking-normal">
                     {" "}
                     /mes

@@ -33,28 +33,28 @@ export const pasos = [
 export const cortes = [
   {
     nombre: "Chuletón de vaca gallega",
-    datos: "45 días · 1,2 kg",
+    datos: "45 días · 1,2 kg",
     nota: "El que pides si alguien te mira mal en la barbacoa.",
     foto: fotoChuleton,
     alt: "Dos chuletones crudos sobre una rejilla de acero, vistos desde arriba",
   },
   {
     nombre: "Lomo alto de frisona",
-    datos: "30 días · 900 g",
+    datos: "30 días · 900 g",
     nota: "Más magro, menos culpa. Un poco menos.",
     foto: fotoLomo,
     alt: "Pieza entera de lomo alto con mucha grasa infiltrada, sobre una tabla de madera",
   },
   {
     nombre: "Tomahawk de rubia",
-    datos: "60 días · 1,5 kg",
+    datos: "60 días · 1,5 kg",
     nota: "Viene con mango de hueso. Sirve para discutir.",
     foto: fotoTomahawk,
     alt: "Costillar madurado con cinco huesos largos apuntando hacia arriba",
   },
   {
     nombre: "Picaña de angus",
-    datos: "21 días · 1 kg",
+    datos: "21 días · 1 kg",
     nota: "Para el que dice que el chuletón tampoco es para tanto.",
     foto: fotoPicana,
     alt: "Mano con guante negro sujetando un corte grueso de vaca con su capa de grasa",
@@ -152,7 +152,7 @@ export const planes = [
     cantidad: "2 chuletones al mes",
     precio: 39,
     extras: [
-      "Unos 2,4 kg de carne",
+      "Unos 2,4 kg de carne",
       "Sal en escamas de regalo",
       "Cancelas cuando quieras",
     ],
@@ -162,7 +162,7 @@ export const planes = [
     cantidad: "4 chuletones al mes",
     precio: 72,
     extras: [
-      "Unos 4,8 kg de carne",
+      "Unos 4,8 kg de carne",
       "Un corte sorpresa cada mes",
       "Envío gratis",
     ],
@@ -173,7 +173,7 @@ export const planes = [
     cantidad: "6 chuletones al mes",
     precio: 99,
     extras: [
-      "Unos 7,2 kg de carne",
+      "Unos 7,2 kg de carne",
       "Eliges tú los cortes",
       "Envío gratis y prioritario",
     ],
@@ -194,7 +194,7 @@ export const preguntas = [
   {
     pregunta: "¿Cuánto dura en la nevera?",
     respuesta:
-      "Envasado al vacío, unos 10 días. Si lo congelas, meses. Aunque nadie lo ha conseguido.",
+      "Envasado al vacío, unos 10 días. Si lo congelas, meses. Aunque nadie lo ha conseguido.",
   },
   {
     pregunta: "¿Enviáis a Canarias o Baleares?",

@@ -6,7 +6,9 @@ const base =
 const variantes = {
   primario: "bg-sangre-700 text-hueso dark:bg-sangre-400 dark:text-carbon",
   secundario: "bg-hueso text-tinta dark:bg-ceniza dark:text-humo",
-  mostaza: "bg-mostaza-400 text-tinta",
+  // Va sobre fondos rojos: el anillo de foco rojo no se vería, así que cambia a hueso (7,9:1) o carbón (6,4:1)
+  mostaza:
+    "bg-mostaza-400 text-tinta focus-visible:outline-hueso dark:focus-visible:outline-carbon",
 };
 
 const tamanos = {

@@ -4,8 +4,8 @@ import { cn } from "../lib/cn.js";
 // Es una lista de datos de verdad (<dl>): el lector de pantalla la lee como pares nombre–valor.
 const datos = [
   { nombre: "Producto", valor: "Lomo alto de vaca gallega" },
-  { nombre: "Maduración", valor: "45 días" },
-  { nombre: "Peso neto", valor: "1,240 kg" },
+  { nombre: "Maduración", valor: "45 días" },
+  { nombre: "Peso neto", valor: "1,240 kg" },
   { nombre: "Nivel de antojo", valor: "Muy alto" },
 ];
 
@@ -13,7 +13,7 @@ function EtiquetaBascula({ className }) {
   return (
     <div
       className={cn(
-        "-rotate-3 border-3 border-tinta bg-mostaza-400 font-display text-tinta shadow-dura-l dark:border-humo dark:shadow-ascua",
+        "-rotate-3 border-3 border-tinta bg-mostaza-400 font-display text-tinta shadow-dura-l motion-safe:animate-caer dark:border-humo dark:shadow-ascua",
         className,
       )}
     >

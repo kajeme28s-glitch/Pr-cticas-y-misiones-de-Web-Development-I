@@ -25,7 +25,7 @@ function Maduracion() {
           Cuántos días lleva colgado
         </TituloSeccion>
         <p className="mt-3 max-w-xl text-tinta-suave dark:text-humo-suave">
-          Cuanto más madura, más sabor y menos agua. A partir de 60 días ya no
+          Cuanto más madura, más sabor y menos agua. A partir de 60 días ya no
           es carne, es una conversación.
         </p>
 
@@ -39,7 +39,7 @@ function Maduracion() {
               )}
             >
               <span className="font-display text-4xl leading-none font-extrabold">
-                {escalon.dias} días
+                {escalon.dias}&nbsp;días
               </span>
               <span>{escalon.sabor}</span>
             </li>

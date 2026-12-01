@@ -56,6 +56,57 @@
   --shadow-dura-s: 3px 3px 0 var(--color-tinta);
   --shadow-dura-m: 6px 6px 0 var(--color-tinta);
   --shadow-dura-l: 10px 10px 0 var(--color-tinta);
+
+  /* ★ Bonus: animaciones de entrada registradas como utilidades (animate-caer, etc.).
+     Solo mueven transform y opacity. Los elementos ya llevan su giro con -rotate-3 (propiedad rotate),
+     así que las keyframes terminan en transform: none y no lo pisan. */
+  --animate-caer: caer 0.9s cubic-bezier(0.3, 1.3, 0.5, 1) both;
+  --animate-temblar: temblar 0.5s ease-in-out 0.9s 2 both;
+  --animate-sellar: sellar 0.35s cubic-bezier(0.2, 1.4, 0.5, 1) 1.1s both;
+
+  /* La etiqueta de la báscula cae desde arriba y rebota */
+  @keyframes caer {
+    0% {
+      opacity: 0;
+      transform: translateY(-4rem) rotate(-10deg);
+    }
+    60% {
+      opacity: 1;
+      transform: translateY(0.5rem) rotate(2deg);
+    }
+    100% {
+      transform: none;
+    }
+  }
+
+  /* El ticket del turno tiembla dos veces cuando la etiqueta aterriza */
+  @keyframes temblar {
+    0%,
+    100% {
+      transform: none;
+    }
+    25% {
+      transform: rotate(6deg);
+    }
+    50% {
+      transform: rotate(-5deg);
+    }
+    75% {
+      transform: rotate(3deg);
+    }
+  }
+
+  /* El sello se estampa: llega grande y girado y se asienta */
+  @keyframes sellar {
+    0% {
+      opacity: 0;
+      transform: scale(1.8) rotate(-20deg);
+    }
+    100% {
+      opacity: 1;
+      transform: none;
+    }
+  }
 }
 
 /* Fondo de azulejo: dos degradados de 2px forman la rejilla de juntas */
@@ -89,6 +140,14 @@
   }
   .dark :focus-visible {
     outline-color: var(--color-mostaza-400);
+  }
+
+  /* Cambio de tema con View Transitions: quitamos el fundido por defecto
+     porque useTema.js anima un círculo que crece desde el botón */
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
   }
 
   /* Safari dibuja su propio triángulo en <summary>; usamos el + del componente */

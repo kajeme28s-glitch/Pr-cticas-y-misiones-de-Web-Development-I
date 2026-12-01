@@ -9,7 +9,7 @@ function Sello({ className }) {
       role="img"
       aria-label="Sello: certificado por el carnicero, está buenísimo"
       className={cn(
-        "size-28 -rotate-12 fill-sangre-700 font-display font-extrabold sm:size-32 dark:fill-sangre-400",
+        "size-28 -rotate-12 fill-sangre-700 font-display font-extrabold motion-safe:animate-sellar sm:size-32 dark:fill-sangre-400",
         className,
       )}
     >
