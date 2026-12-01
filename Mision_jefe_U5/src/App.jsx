@@ -4,6 +4,10 @@ import Pasos from "./components/Pasos.jsx";
 import Cortes from "./components/Cortes.jsx";
 import MapaVaca from "./components/MapaVaca.jsx";
 import Maduracion from "./components/Maduracion.jsx";
+import Planes from "./components/Planes.jsx";
+import Preguntas from "./components/Preguntas.jsx";
+import Pedido from "./components/Pedido.jsx";
+import Pie from "./components/Pie.jsx";
 
 function App() {
   return (
@@ -22,7 +26,11 @@ function App() {
         <Cortes />
         <MapaVaca />
         <Maduracion />
+        <Planes />
+        <Preguntas />
+        <Pedido />
       </main>
+      <Pie />
     </>
   );
 }

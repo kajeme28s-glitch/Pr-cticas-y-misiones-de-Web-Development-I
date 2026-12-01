@@ -90,4 +90,9 @@
   .dark :focus-visible {
     outline-color: var(--color-mostaza-400);
   }
+
+  /* Safari dibuja su propio triángulo en <summary>; usamos el + del componente */
+  summary::-webkit-details-marker {
+    display: none;
+  }
 }

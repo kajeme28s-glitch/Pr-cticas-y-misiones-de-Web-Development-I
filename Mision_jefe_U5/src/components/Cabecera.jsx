@@ -1,13 +1,7 @@
 import Logo from "./Logo.jsx";
 import BotonTema from "./BotonTema.jsx";
 import Boton from "./Boton.jsx";
-
-const enlaces = [
-  { href: "#como", texto: "Cómo funciona" },
-  { href: "#cortes", texto: "Cortes" },
-  { href: "#planes", texto: "Planes" },
-  { href: "#preguntas", texto: "Preguntas" },
-];
+import { enlaces } from "../data.js";
 
 // Flexbox con flex-wrap: hasta lg el nav baja a una segunda fila (order-last + w-full)
 // y, si no cabe, se desliza en horizontal; desde lg vuelve a su sitio entre el logo y los botones.

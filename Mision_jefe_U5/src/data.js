@@ -5,6 +5,14 @@ import fotoPicana from "./assets/corte-picana.webp";
 
 // Contenido de la landing separado de los componentes: para cambiar un texto no hay que tocar el JSX.
 
+// Navegación: la usan la cabecera y el pie
+export const enlaces = [
+  { href: "#como", texto: "Cómo funciona" },
+  { href: "#cortes", texto: "Cortes" },
+  { href: "#planes", texto: "Planes" },
+  { href: "#preguntas", texto: "Preguntas" },
+];
+
 export const pasos = [
   {
     titulo: "Eliges la caja",
@@ -137,3 +145,64 @@ export const escala = [
     clases: "bg-sangre-800 text-hueso dark:bg-sangre-500",
   },
 ];
+
+export const planes = [
+  {
+    nombre: "La de prueba",
+    cantidad: "2 chuletones al mes",
+    precio: 39,
+    extras: [
+      "Unos 2,4 kg de carne",
+      "Sal en escamas de regalo",
+      "Cancelas cuando quieras",
+    ],
+  },
+  {
+    nombre: "La de siempre",
+    cantidad: "4 chuletones al mes",
+    precio: 72,
+    extras: [
+      "Unos 4,8 kg de carne",
+      "Un corte sorpresa cada mes",
+      "Envío gratis",
+    ],
+    destacado: true,
+  },
+  {
+    nombre: "La del clan",
+    cantidad: "6 chuletones al mes",
+    precio: 99,
+    extras: [
+      "Unos 7,2 kg de carne",
+      "Eliges tú los cortes",
+      "Envío gratis y prioritario",
+    ],
+  },
+];
+
+export const preguntas = [
+  {
+    pregunta: "¿Puedo saltarme un mes?",
+    respuesta:
+      "Sí. Desde tu cuenta pausas el próximo envío hasta tres días antes. Sin llamadas ni formularios eternos.",
+  },
+  {
+    pregunta: "¿Y si no estoy en casa?",
+    respuesta:
+      "La caja aguanta 48 horas fría. Te avisamos el día antes para que elijas otra hora o un vecino de confianza.",
+  },
+  {
+    pregunta: "¿Cuánto dura en la nevera?",
+    respuesta:
+      "Envasado al vacío, unos 10 días. Si lo congelas, meses. Aunque nadie lo ha conseguido.",
+  },
+  {
+    pregunta: "¿Enviáis a Canarias o Baleares?",
+    respuesta:
+      "Todavía no. El hielo seco y los aviones no se llevan bien, pero estamos en ello.",
+  },
+];
+
+// Autores de las fotos (Pexels y Unsplash, licencia libre)
+export const creditosFotos =
+  "Dana Cetojevic, Magnus Jonasson, Pits Riccardo, Engin Akyurt, Tiago Morheto y Jagjeet Dhuna (Pexels y Unsplash)";
