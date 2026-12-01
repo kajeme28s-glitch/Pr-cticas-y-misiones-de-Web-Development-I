@@ -1,5 +1,9 @@
 import Cabecera from "./components/Cabecera.jsx";
 import Hero from "./components/Hero.jsx";
+import Pasos from "./components/Pasos.jsx";
+import Cortes from "./components/Cortes.jsx";
+import MapaVaca from "./components/MapaVaca.jsx";
+import Maduracion from "./components/Maduracion.jsx";
 
 function App() {
   return (
@@ -14,6 +18,10 @@ function App() {
       <Cabecera />
       <main id="contenido">
         <Hero />
+        <Pasos />
+        <Cortes />
+        <MapaVaca />
+        <Maduracion />
       </main>
     </>
   );
