@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import FormularioPedido from "@/components/FormularioPedido";
 import { fotoDe, getCorte, getCortes } from "@/lib/cortes";
+import { CANTIDAD_MAXIMA } from "@/lib/pedidos";
 
 // En el build se generan como HTML estático las páginas de todos los cortes que existen.
 // Un slug que no esté aquí se intenta renderizar al pedirlo y acaba en notFound().
@@ -57,6 +59,13 @@ export default async function CortePage({ params }: PageProps<"/cortes/[slug]">)
           <h2 className="font-display font-bold text-perejil-700">Cómo hacerlo en casa</h2>
           <p className="mt-1">{corte.consejo}</p>
         </div>
+        {/* Frontera servidor/cliente: el servidor le pasa datos simples (props serializables) */}
+        <FormularioPedido
+          slug={corte.slug}
+          nombreCorte={corte.nombre}
+          precio={corte.precio}
+          maximo={CANTIDAD_MAXIMA}
+        />
       </div>
     </article>
   );
