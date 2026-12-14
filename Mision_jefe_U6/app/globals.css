@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* Mismos tokens que la landing de la M5 (Trick or Meat), solo el tema claro. */
+@theme {
+  --color-*: initial;
+
+  --color-azulejo: #fbeff0; /* fondo de página */
+  --color-hueso: #fffdf8; /* tarjetas, cabecera, pie */
+  --color-tinta: #1d1a19; /* texto y bordes */
+  --color-tinta-suave: #5a4f4c; /* texto secundario */
+
+  --color-sangre-50: #f7d9dd;
+  --color-sangre-700: #9b1c2e; /* color de marca */
+  --color-sangre-800: #6e1222;
+
+  --color-mostaza-400: #f2b330; /* etiquetas, siempre con texto tinta */
+  --color-perejil-50: #dcebe2;
+  --color-perejil-700: #1e5b43;
+
+  --font-display: "Bricolage Grotesque Variable", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
+
+  /* Sombras duras, sin desenfoque */
+  --shadow-dura-s: 3px 3px 0 var(--color-tinta);
+  --shadow-dura-m: 6px 6px 0 var(--color-tinta);
+}
+
+body {
+  background: var(--color-azulejo);
+  color: var(--color-tinta);
+  font-family: var(--font-body);
+}
