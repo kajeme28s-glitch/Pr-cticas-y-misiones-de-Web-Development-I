@@ -28,7 +28,7 @@ export default async function CortePage({ params }: PageProps<"/cortes/[slug]">)
   if (!corte) notFound();
 
   return (
-    <article className="grid grid-cols-1 gap-8 md:grid-cols-2">
+    <article className="grid grid-cols-1 items-start gap-8 md:grid-cols-2">
       <Image
         src={fotoDe(corte)}
         alt={corte.alt}
@@ -36,7 +36,7 @@ export default async function CortePage({ params }: PageProps<"/cortes/[slug]">)
         height={480}
         priority
         sizes="(min-width: 768px) 50vw, 100vw"
-        className="aspect-4/3 w-full rounded-lg border-2 border-tinta object-cover shadow-dura-m"
+        className="aspect-4/3 w-full rounded-lg border-2 border-tinta object-cover shadow-dura-m md:sticky md:top-6"
       />
       <div className="flex flex-col gap-4">
         <p className="w-fit rounded bg-mostaza-400 px-2 py-0.5 font-bold">
